@@ -28,8 +28,8 @@ This repository is the **official release channel for the Kairo Android app**. E
 | | |
 |---|---|
 | **File** | `Kairo.apk` |
-| **Latest version** | v1.2.0 |
-| **Size** | 9.2 MB |
+| **Latest version** | v1.3.0 |
+| **Size** | 12.0 MB |
 | **Requires** | Android 8.0 (API 26) or newer |
 | **Package** | `shop.anxhora.kairo` |
 | **Direct link** | https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo.apk |
@@ -42,7 +42,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 - **Google sign-in** — one tap with your Google account. The exact same Kairo account works on the website and the app.
 - **Everything stays in sync** — My List, Continue Watching and your profile are shared between Android and the web.
 - **Built for the catalog** — smooth dark UI, instant search and a distraction-free player.
-- **Updates itself** — Kairo checks GitHub on every launch and installs the new version right inside the app.\n- **A notification on every launch** — Kairo greets you with a notification each time you open the app (allow notifications once).\n- **Small and clean** — about 9 MB, no ads, no bloat.
+- **Updates itself** — Kairo checks GitHub on every launch and installs the new version right inside the app.\n- **A notification on every launch** — Kairo greets you with a notification each time you open the app (allow notifications once).\n- **Native player** — episodes play in a built-in ExoPlayer (MP4 / MKV / WebM / HLS) — no browser limits, no ad pages.`n- **QR sign-in for PC / TV** — scan the QR shown on the big screen with this app to sign that device in.`n- **Send to my phone** — if a browser can't play a title, tap "Send to my phone" and it opens here in the native player.`n- **Small and clean** — about 12 MB, no ads, no bloat.
 
 ## Install
 
@@ -79,6 +79,13 @@ This repository is the **official release channel for the Kairo Android app**. E
 | Hosting | Vercel — https://kairo.anxhora.shop |
 
 ## Release history
+
+### v1.3.0 — native player + QR sign-in
+
+- **Native media player** — ExoPlayer plays the direct streams (MP4/MKV/WebM/HLS) inside the app; automatic fallback to the next direct source; no third-party embed/ad pages.
+- **No more ad redirects** — the web player now uses direct streams only and shows *Send to my phone* when a browser can't decode the video.
+- **Send to my phone** — sends an instant push (per-user FCM topic) with the episode link; tapping opens the native player on Android.
+- **QR sign-in for PC / TV** — the login page shows a QR code; open Kairo on your phone, tap **QR**, scan it and the desktop signs in with the same account.
 
 ### v1.2.0 — ANXHORA ID sign-in
 
