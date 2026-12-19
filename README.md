@@ -28,8 +28,8 @@ This repository is the **official release channel for the Kairo Android app**. E
 | | |
 |---|---|
 | **File** | `Kairo.apk` |
-| **Latest version** | v1.0.0 |
-| **Size** | 12.1 MB |
+| **Latest version** | v1.1.0 |
+| **Size** | 9.2 MB |
 | **Requires** | Android 8.0 (API 26) or newer |
 | **Package** | `shop.anxhora.kairo` |
 | **Direct link** | https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo.apk |
@@ -42,7 +42,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 - **Google sign-in** — one tap with your Google account. The exact same Kairo account works on the website and the app.
 - **Everything stays in sync** — My List, Continue Watching and your profile are shared between Android and the web.
 - **Built for the catalog** — smooth dark UI, instant search and a distraction-free player.
-- **Small and clean** — about 12 MB, no ads, no bloat.
+- **Updates itself** — Kairo checks GitHub on every launch and installs the new version right inside the app.\n- **A notification on every launch** — Kairo greets you with a notification each time you open the app (allow notifications once).\n- **Small and clean** — about 9 MB, no ads, no bloat.
 
 ## Install
 
@@ -79,6 +79,13 @@ This repository is the **official release channel for the Kairo Android app**. E
 | Hosting | Vercel — https://kairo.anxhora.shop |
 
 ## Release history
+
+### v1.1.0 — self-updating release
+
+- **In-app updater** — auto-checks GitHub Releases on every launch; when a new version is out, tap *Update now* and Kairo downloads and installs it itself (no browser needed)
+- **Launch notification** — a Kairo notification is posted every time the app launches
+- **Fixed** — player now shows the correct Play / Pause (and Mute) icon at all times
+- **Signed release build** — versionCode 2, versionName 1.1.0, smaller APK (9.2 MB)
 
 ### v1.0.0 — first public release
 
