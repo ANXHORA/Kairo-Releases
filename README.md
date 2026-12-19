@@ -28,7 +28,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 | | |
 |---|---|
 | **File** | `Kairo.apk` |
-| **Latest version** | v1.1.0 |
+| **Latest version** | v1.2.0 |
 | **Size** | 9.2 MB |
 | **Requires** | Android 8.0 (API 26) or newer |
 | **Package** | `shop.anxhora.kairo` |
@@ -79,6 +79,13 @@ This repository is the **official release channel for the Kairo Android app**. E
 | Hosting | Vercel — https://kairo.anxhora.shop |
 
 ## Release history
+
+### v1.2.0 — ANXHORA ID sign-in
+
+- **Sign in with ANXHORA ID** — the shared ANXHORA account works across every *.anxhora.shop app; after signing in you're redirected straight back into Kairo
+- **Guest account** — use My List and Continue Watching without an account (saved on the device); when you sign in, your list is merged into your account
+- **Same account on every device** — your account id is your verified email, so web, Android and ANXHORA ID all share one My List / watch history
+- **Google button works inside the app** — native Google Sign-In bridge for the in-app button, plus App Links verification (ssetlinks.json)
 
 ### v1.1.0 — self-updating release
 
