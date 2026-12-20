@@ -11,7 +11,7 @@
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)
 ![By ANXHORA](https://img.shields.io/badge/by-ANXHORA-1492ff?style=for-the-badge)
 
-[**⬇ Download Kairo-v1.6.0.apk**](https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.6.0.apk) · [Website](https://kairo.anxhora.shop) · [Download page](https://kairo.anxhora.shop/download) · [Source](https://github.com/ANXHORA/kairo)
+[**⬇ Download Kairo-v1.7.0.apk**](https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.7.0.apk) · [Website](https://kairo.anxhora.shop) · [Download page](https://kairo.anxhora.shop/download) · [Source](https://github.com/ANXHORA/kairo)
 
 </div>
 
@@ -21,18 +21,18 @@
 
 Kairo is a streaming front end by **ANXHORA** with a JioHotstar-style experience — a fast catalogue of anime, movies and series, a focused player, and a clean dark interface.
 
-This repository is the **official release channel for the Kairo Android app**. Every release publishes one APK named after its version — **`Kairo-v<version>.apk`** (latest: `Kairo-v1.6.0.apk`) — that you can sideload on any Android 8.0+ device.
+This repository is the **official release channel for the Kairo Android app**. Every release publishes one APK named after its version — **`Kairo-v<version>.apk`** (latest: `Kairo-v1.7.0.apk`) — that you can sideload on any Android 8.0+ device.
 
 ## Download
 
 | | |
 |---|---|
-| **File** | `Kairo-v1.6.0.apk` |
-| **Latest version** | v1.6.0 (versionCode 8) |
-| **Size** | `13.2 MB` |
+| **File** | `Kairo-v1.7.0.apk` |
+| **Latest version** | v1.7.0 (versionCode 9) |
+| **Size** | `13.3 MB` |
 | **Requires** | Android 8.0 (API 26) or newer |
 | **Package** | `shop.anxhora.kairo` |
-| **Direct link** | https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.6.0.apk |
+| **Direct link** | https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.7.0.apk |
 
 > The same APK is also served from the official website: **https://kairo.anxhora.shop/download**
 
@@ -55,7 +55,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 
 ## Install
 
-1. Tap **[Download Kairo-v1.6.0.apk](https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.6.0.apk)** on your Android phone.
+1. Tap **[Download Kairo-v1.7.0.apk](https://github.com/ANXHORA/Kairo-Releases/releases/latest/download/Kairo-v1.7.0.apk)** on your Android phone.
 2. Open the downloaded file. When Android asks, allow **Install unknown apps** for your browser or file manager.
 3. Open **Kairo**, finish the short intro, and sign in with Google when you want your list synced (guest mode works too).
 
@@ -92,7 +92,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 
 ## Release history
 
-### v1.6.0 — native rewrite, offline, settings, widget, mini player
+### v1.7.0 — native rewrite, offline, settings, widget, mini player
 
 - **100% native Kotlin app** — the WebView shell is gone; every screen is Jetpack Compose and the player is Media3 ExoPlayer.
 - **Works offline** — catalogue, My List and Continue Watching are cached locally; offline removals and progress sync on reconnect.
@@ -104,7 +104,7 @@ This repository is the **official release channel for the Kairo Android app**. E
 - **QR sign-in moved** — the QR scanner lives only in **Profile → Sign in on PC / TV (scan QR)**; the website no longer shows QR sign-in on phones.
 - **Stays signed in** — the Google / Firebase session is restored on every launch.
 - **GitHub links** — repository links on the homepage, footer and download page.
-- **APK** — `Kairo-v1.6.0.apk`, versionCode 8.
+- **APK** — `Kairo-v1.7.0.apk`, versionCode 9.
 
 ### v1.3.1 — versioned APK name
 
